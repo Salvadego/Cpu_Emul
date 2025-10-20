@@ -1,0 +1,14 @@
+Checks: >
+  -*,
+  clang-analyzer-*,
+  cppcoreguidelines-*,
+  readability-*,
+  bugprone-*,
+  performance-*,
+  google-*,
+  -altera-*,
+  -llvmlibc-*,
+  -concurrency-*,
+  -readability-identifier-length
+WarningsAsErrors: ''
+FormatStyle: google
